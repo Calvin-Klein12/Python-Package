@@ -1,0 +1,1 @@
+from .generator import project_structure
